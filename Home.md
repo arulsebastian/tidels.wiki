@@ -1,0 +1,5 @@
+Tidels - The educational web
+
+# **How to install**
+
+Download Spring Tool Suite from https://spring.io/tools/sts
